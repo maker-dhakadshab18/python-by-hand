@@ -1,5 +1,6 @@
 import json
 import os
+from json import JSONDecodeError
 
 # 1. load expenses.json
 def load_data():
