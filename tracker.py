@@ -13,7 +13,7 @@ def save_data_helper(expenses):
         json.dump(expenses,file)
 
 def add_expense(expenses):
-    item = input("Enter a item name : ")
+    item = input("Enter an item name : ")
     while True:
         try:
             amount = float(input("Enter item amount : "))
@@ -58,7 +58,7 @@ def delete_expense(expenses):
     if 1 <= index_no_to_delete <= len(expenses) :
         print(expenses[index_no_to_delete-1])
         expenses.pop(index_no_to_delete-1)
-        print("This item is romoved successfully.")
+        print("This item is removed successfully.")
     else:
         print("You entered a wrong index value!")
     save_data_helper(expenses)
@@ -69,13 +69,13 @@ def main():
     while True:
         print(f"""| MENU | -> 
         Choose b/w 1 - 5 : 
-        1. Add a expense
+        1. Add an expense
         2. Show all data
-        3. Show total by catagory
-        4. Delete a expense 
+        3. Show total by category
+        4. Delete an expense 
         5. Quit
         """)
-        choice = input("Enter Your choise : ")
+        choice = input("Enter Your choice : ")
 
         match choice:
             case '1':
@@ -90,7 +90,6 @@ def main():
                 break
             case _:
                 print("Invalid choice")
-
 
 if __name__ == "__main__":
     main()
